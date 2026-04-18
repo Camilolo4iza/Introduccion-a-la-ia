@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NeuroVerse — Explora el futuro de la Inteligencia Artificial. Una experiencia interactiva sobre IA, aprendizaje automático y el impacto de la tecnología en el mundo." />
+  <title>NeuroVerse — The Future of AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       NAVIGATION — Sticky glassmorphism navbar
+  ═══════════════════════════════════════════════════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">◆</span> Neuro<span class="logo-accent">Verse</span>
+      </a>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about" class="nav-link">Acerca de</a></li>
+        <li><a href="#capabilities" class="nav-link">Capacidades</a></li>
+        <li><a href="#demo" class="nav-link">Demo IA</a></li>
+        <li><a href="#timeline" class="nav-link">Cronología</a></li>
+        <li><a href="#contact" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <!-- Hamburger button for mobile -->
+      <button id="hamburger" class="hamburger" aria-label="Abrir menú">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+    <!-- Mobile overlay -->
+    <div id="mobile-overlay" class="mobile-overlay"></div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       HERO — Full-viewport canvas + typing headline
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id="hero" class="hero">
+    <canvas id="neural-canvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-tag">✦ Bienvenido al futuro</p>
+      <h1 class="hero-title">
+        <span id="typed-text" class="typed-text"></span>
+        <span class="cursor">|</span>
+      </h1>
+      <p class="hero-subtitle">
+        Explora cómo la Inteligencia Artificial está transformando cada aspecto de nuestra vida, desde la medicina hasta el arte.
+      </p>
+      <div class="hero-buttons">
+        <a href="#demo" class="btn btn-primary">Probar Demo IA</a>
+        <a href="#about" class="btn btn-outline">Descubrir más</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <p>Desliza hacia abajo</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       ABOUT — Stats + staggered text reveals
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Acerca de la IA</span>
+        <h2 class="section-title">La revolución silenciosa que lo cambia todo</h2>
+        <p class="section-desc">
+          La Inteligencia Artificial ha dejado de ser ciencia ficción. 
+          Hoy impulsa los autos que conducimos, las recomendaciones que vemos 
+          y los diagnósticos que salvan vidas.
+        </p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <div class="stat-icon">🧠</div>
+          <span class="stat-number" data-target="190">0</span><span class="stat-suffix">B</span>
+          <p class="stat-label">Parámetros en GPT-4</p>
+        </div>
+        <div class="stat-card reveal" style="--delay: 0.15s">
+          <div class="stat-icon">📈</div>
+          <span class="stat-number" data-target="97">0</span><span class="stat-suffix">%</span>
+          <p class="stat-label">Precisión en detección de imágenes</p>
+        </div>
+        <div class="stat-card reveal" style="--delay: 0.3s">
+          <div class="stat-icon">🌍</div>
+          <span class="stat-number" data-target="15">0</span><span class="stat-suffix">T</span>
+          <p class="stat-label">Valor del mercado IA en 2030 (USD)</p>
+        </div>
+        <div class="stat-card reveal" style="--delay: 0.45s">
+          <div class="stat-icon">⚡</div>
+          <span class="stat-number" data-target="300">0</span><span class="stat-suffix">M</span>
+          <p class="stat-label">Empleos impactados por IA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       CAPABILITIES — Flip cards
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id="capabilities" class="section capabilities">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Capacidades</span>
+        <h2 class="section-title">¿Qué puede hacer la IA?</h2>
+        <p class="section-desc">Haz clic o pasa el cursor sobre cada tarjeta para descubrir más.</p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Card 1: NLP -->
+        <div class="flip-card reveal" style="--delay: 0s">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <div class="card-icon">💬</div>
+              <h3>Procesamiento de Lenguaje Natural</h3>
+              <p class="card-hint">Haz clic para saber más →</p>
+            </div>
+            <div class="flip-card-back">
+              <h3>NLP</h3>
+              <p>La IA puede entender, generar y traducir lenguaje humano. Chatbots, asistentes de voz y traductores automáticos usan NLP para comunicarse de forma natural.</p>
+              <span class="back-tag">Ejemplo: ChatGPT, Google Translate</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Computer Vision -->
+        <div class="flip-card reveal" style="--delay: 0.12s">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <div class="card-icon">👁️</div>
+              <h3>Visión por Computadora</h3>
+              <p class="card-hint">Haz clic para saber más →</p>
+            </div>
+            <div class="flip-card-back">
+              <h3>Computer Vision</h3>
+              <p>Los algoritmos de visión dan «ojos» a las máquinas: reconocen rostros, detectan tumores en radiografías y permiten que los autos autónomos vean la carretera.</p>
+              <span class="back-tag">Ejemplo: Tesla Autopilot, Face ID</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Generative AI -->
+        <div class="flip-card reveal" style="--delay: 0.24s">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <div class="card-icon">🎨</div>
+              <h3>IA Generativa</h3>
+              <p class="card-hint">Haz clic para saber más →</p>
+            </div>
+            <div class="flip-card-back">
+              <h3>Generative AI</h3>
+              <p>Modelos capaces de crear imágenes, música, código y texto desde cero. La creatividad artificial ya es indistinguible de la humana en muchos campos.</p>
+              <span class="back-tag">Ejemplo: DALL·E, Midjourney, Suno</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Robotics -->
+        <div class="flip-card reveal" style="--delay: 0.36s">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <div class="card-icon">🤖</div>
+              <h3>Robótica Inteligente</h3>
+              <p class="card-hint">Haz clic para saber más →</p>
+            </div>
+            <div class="flip-card-back">
+              <h3>Robotics</h3>
+              <p>Robots con IA pueden caminar, manipular objetos y aprender de su entorno. Desde cirugías asistidas hasta almacenes automatizados, la robótica avanza rápidamente.</p>
+              <span class="back-tag">Ejemplo: Boston Dynamics, Da Vinci</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       DEMO — Real-time AI text simulator
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id="demo" class="section demo">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Demo Interactiva</span>
+        <h2 class="section-title">Simula una conversación con IA</h2>
+        <p class="section-desc">Escribe un tema y observa cómo la "IA" genera una respuesta en tiempo real.</p>
+      </div>
+
+      <div class="demo-container reveal">
+        <div class="demo-window">
+          <div class="demo-titlebar">
+            <div class="titlebar-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="titlebar-text">neuroverse-ai — terminal</span>
+          </div>
+
+          <div id="demo-output" class="demo-output">
+            <div class="output-line system-line">
+              <span class="prompt-prefix">sistema &gt;</span> NeuroVerse AI v2.4 lista. Escribe un tema para comenzar.
+            </div>
+          </div>
+
+          <form id="demo-form" class="demo-input-bar" autocomplete="off">
+            <span class="input-prefix">tú &gt;</span>
+            <input
+              id="demo-input"
+              type="text"
+              class="demo-input"
+              placeholder="Ej: ¿Qué es el aprendizaje profundo?"
+              maxlength="120"
+            />
+            <button type="submit" class="demo-send" aria-label="Enviar">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2L15 22L11 13L2 9L22 2Z"/></svg>
+            </button>
+          </form>
+        </div>
+
+        <div class="demo-suggestions">
+          <p>Prueba con:</p>
+          <button class="suggestion-chip" data-prompt="¿Qué es una red neuronal?">Red neuronal</button>
+          <button class="suggestion-chip" data-prompt="¿Cómo funciona el aprendizaje automático?">Machine Learning</button>
+          <button class="suggestion-chip" data-prompt="¿Qué es el procesamiento de lenguaje natural?">NLP</button>
+          <button class="suggestion-chip" data-prompt="¿Cuál es el futuro de la IA?">Futuro de la IA</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       TIMELINE — AI milestones
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id="timeline" class="section timeline-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Cronología</span>
+        <h2 class="section-title">Hitos de la Inteligencia Artificial</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item reveal" style="--delay: 0s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1950</span>
+            <h3>Test de Turing</h3>
+            <p>Alan Turing propone la pregunta «¿Pueden pensar las máquinas?» y diseña su famoso test.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" style="--delay: 0.1s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1956</span>
+            <h3>Conferencia de Dartmouth</h3>
+            <p>Se acuña oficialmente el término «Inteligencia Artificial» en un taller histórico.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" style="--delay: 0.2s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">1997</span>
+            <h3>Deep Blue vence a Kasparov</h3>
+            <p>La supercomputadora de IBM derrota al campeón mundial de ajedrez por primera vez.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" style="--delay: 0.3s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2012</span>
+            <h3>Revolución del Deep Learning</h3>
+            <p>AlexNet gana ImageNet y demuestra el poder de las redes neuronales profundas.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" style="--delay: 0.4s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2016</span>
+            <h3>AlphaGo derrota a Lee Sedol</h3>
+            <p>DeepMind logra lo que se consideraba imposible: vencer en Go a un maestro humano.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" style="--delay: 0.5s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2022</span>
+            <h3>ChatGPT cambia el mundo</h3>
+            <p>OpenAI lanza ChatGPT y la IA generativa se vuelve accesible para todos.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" style="--delay: 0.6s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2025</span>
+            <h3>Agentes autónomos</h3>
+            <p>Los agentes de IA comienzan a realizar tareas complejas de forma autónoma en el mundo real.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       CONTACT — Animated form with validation
+  ═══════════════════════════════════════════════════════════════ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Contacto</span>
+        <h2 class="section-title">¿Listo para explorar la IA?</h2>
+        <p class="section-desc">Déjanos tus datos y te enviaremos recursos exclusivos sobre Inteligencia Artificial.</p>
+      </div>
+
+      <form id="contact-form" class="contact-form reveal" novalidate>
+        <div class="form-group">
+          <input type="text" id="form-name" class="form-input" placeholder=" " required minlength="2" />
+          <label for="form-name" class="form-label">Nombre completo</label>
+          <span class="form-highlight"></span>
+          <span class="form-error">Por favor, ingresa tu nombre</span>
+        </div>
+        <div class="form-group">
+          <input type="email" id="form-email" class="form-input" placeholder=" " required />
+          <label for="form-email" class="form-label">Correo electrónico</label>
+          <span class="form-highlight"></span>
+          <span class="form-error">Ingresa un correo válido</span>
+        </div>
+        <div class="form-group">
+          <select id="form-interest" class="form-input form-select" required>
+            <option value="" disabled selected>Selecciona tu interés</option>
+            <option value="nlp">Procesamiento de Lenguaje Natural</option>
+            <option value="cv">Visión por Computadora</option>
+            <option value="gen">IA Generativa</option>
+            <option value="robot">Robótica</option>
+            <option value="other">Otro</option>
+          </select>
+          <label for="form-interest" class="form-label form-label--select">Área de interés</label>
+          <span class="form-highlight"></span>
+          <span class="form-error">Selecciona un área</span>
+        </div>
+        <div class="form-group full-width">
+          <textarea id="form-message" class="form-input form-textarea" placeholder=" " rows="4"></textarea>
+          <label for="form-message" class="form-label">Mensaje (opcional)</label>
+          <span class="form-highlight"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-submit" id="form-submit">
+          <span class="btn-text">Enviar mensaje</span>
+          <span class="btn-loader"></span>
+          <span class="btn-success">✓ ¡Enviado!</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">◆</span> Neuro<span class="logo-accent">Verse</span>
+        <p>Explorando el futuro de la Inteligencia Artificial.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">Acerca de</a>
+        <a href="#capabilities">Capacidades</a>
+        <a href="#demo">Demo</a>
+        <a href="#timeline">Cronología</a>
+        <a href="#contact">Contacto</a>
+      </div>
+      <p class="footer-copy">© 2026 NeuroVerse — Proyecto educativo de demostración.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
